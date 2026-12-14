@@ -1,0 +1,129 @@
+- name: session-01
+  color: "1d76db"
+  description: "Séance 1 — Cadrage recherche"
+- name: session-02
+  color: "1d76db"
+  description: "Séance 2 — Revue de littérature"
+- name: session-03
+  color: "1d76db"
+  description: "Séance 3 — Données et qualité"
+- name: session-04
+  color: "1d76db"
+  description: "Séance 4 — Architecture BI/Big Data"
+- name: session-05
+  color: "1d76db"
+  description: "Séance 5 — Modélisation et KPI"
+- name: session-06
+  color: "1d76db"
+  description: "Séance 6 — Protocole expérimental"
+- name: session-07
+  color: "1d76db"
+  description: "Séance 7 — Méthodes analytiques"
+- name: session-08
+  color: "1d76db"
+  description: "Séance 8 — BI et aide à la décision"
+- name: session-09
+  color: "1d76db"
+  description: "Séance 9 — Éthique et équité"
+- name: session-10
+  color: "1d76db"
+  description: "Séance 10 — Soutenance"
+- name: jalon-1
+  color: "fbca04"
+  description: "J1 — Problématique"
+- name: jalon-2
+  color: "fbca04"
+  description: "J2 — Revue de littérature"
+- name: jalon-3
+  color: "fbca04"
+  description: "J3 — Données et qualité"
+- name: jalon-4
+  color: "fbca04"
+  description: "J4 — Architecture et pipelines"
+- name: jalon-5
+  color: "fbca04"
+  description: "J5 — Entrepôt et KPI"
+- name: jalon-6
+  color: "fbca04"
+  description: "J6 — Protocole expérimental"
+- name: jalon-7
+  color: "fbca04"
+  description: "J7 — Dashboards"
+- name: jalon-8
+  color: "fbca04"
+  description: "J8 — Résultats"
+- name: jalon-9
+  color: "fbca04"
+  description: "J9 — Équité et limites"
+- name: jalon-10
+  color: "fbca04"
+  description: "J10 — Gouvernance et réplication"
+- name: jalon-11
+  color: "fbca04"
+  description: "J11 — Soutenance"
+- name: axe-A
+  color: "5319e7"
+  description: "Axe A — Prévision"
+- name: axe-B
+  color: "5319e7"
+  description: "Axe B — Détection d'anomalies"
+- name: axe-C
+  color: "5319e7"
+  description: "Axe C — Équité territoriale"
+- name: axe-D
+  color: "5319e7"
+  description: "Axe D — Évaluation causale"
+- name: axe-E
+  color: "5319e7"
+  description: "Axe E — Qualité des données"
+- name: axe-F
+  color: "5319e7"
+  description: "Axe F — Optimisation"
+- name: bug
+  color: "d73a4a"
+  description: "Bug ou erreur dans le matériel"
+- name: question
+  color: "d876e3"
+  description: "Question d'étudiant"
+- name: help-wanted
+  color: "008672"
+  description: "Aide demandée"
+- name: enhancement
+  color: "a2eeef"
+  description: "Amélioration du cours"
+- name: documentation
+  color: "0075ca"
+  description: "Documentation"
+- name: concept
+  color: "c5def5"
+  description: "Concept théorique"
+- name: methodology
+  color: "bfd4f2"
+  description: "Méthodologie de recherche"
+- name: reproducibility
+  color: "006b75"
+  description: "Reproductibilité et science ouverte"
+- name: ethics
+  color: "e99695"
+  description: "Éthique et conformité"
+- name: gdpr
+  color: "e99695"
+  description: "Protection des données"
+- name: good-first-issue
+  color: "7057ff"
+  description: "Bonne première issue"
+- name: wontfix
+  color: "ffffff"
+  description: "Ne sera pas traité"
+- name: duplicate
+  color: "cfd3d7"
+  description: "Doublon"
+- name: priority-high
+  color: "b60205"
+  description: "Priorité haute"
+- name: priority-medium
+  color: "fbca04"
+  description: "Priorité moyenne"
+- name: priority-low
+  color: "0e8a16"
+  description: "Priorité basse"

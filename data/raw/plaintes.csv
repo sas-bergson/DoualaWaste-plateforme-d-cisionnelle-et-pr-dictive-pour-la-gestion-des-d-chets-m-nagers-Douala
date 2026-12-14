@@ -1,0 +1,3 @@
+plainte_id,date_heure,quartier,theme,delai_traitement_h
+P001,2026-01-01T08:20:00,Akwa,collecte_absente,12
+P002,2026-01-01T09:10:00,New Bell,conteneur_debordant,6

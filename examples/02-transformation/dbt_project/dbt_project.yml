@@ -1,0 +1,7 @@
+name: doualawaste
+version: "1.0.0"
+config-version: 2
+profile: doualawaste
+
+model-paths: ["models"]
+seed-paths: ["seeds"]
